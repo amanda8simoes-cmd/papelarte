@@ -1,0 +1,8 @@
+{
+  "name": "PapelArte - Sistema de Gestão de Estoque",
+  "description": "Uma aplicação web completa para gestão de estoque com cadastro de materiais, controle de movimentações, dashboard analítico e previsão de demanda com IA para otimizar o controle de inventário.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
